@@ -65,6 +65,7 @@ Built a banking interface with responsive account dashboards, transaction histor
 - Finalist — Sber × Prosto × ITMO hackathon (2025).
 - Semifinalist — Yandex University Battle, Y&Y Cup (2024).
 - National winner — StudRussia, Global Compassion category.
+- Two-time best student laureate, ITMO University.
 - Volunteer and community organizer, helping international students adapt to life and study in Russia.
 
 I'm interested in frontend and full-stack opportunities, useful products, and practical applications of AI.
