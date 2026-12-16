@@ -28,7 +28,7 @@ Built a pickup-ordering app with a menu, cart, checkout, order tracking, and a k
 
 Built a mobile-first university community app with real-time communication, anonymous interactions, a staff directory, and administration tools. Implemented a Go backend, JWT authentication, and WebSocket connections.
 
-**Stack:** React, Go, PostgreSQL, WebSocket, Docker.
+**Stack:** React, Tanstack Query, Go, PostgreSQL, WebSocket, Docker.
 
 ### [Kamchatka Adventures](https://github.com/Jimike110/Kamchatka/)
 
